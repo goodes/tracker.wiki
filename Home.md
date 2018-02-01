@@ -10,4 +10,6 @@
 * Tracking Number(s)
 * Tracking URL
 * History
+* Order Date
+* Expected Date
 
