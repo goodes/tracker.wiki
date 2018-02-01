@@ -1,4 +1,4 @@
-## Fields
+*Fields*
 
 * State
 * Vendor
@@ -7,9 +7,26 @@
 * Item number / Item Count
 * Description
 * Image URL
-* Tracking Number(s)
-* Tracking URL
+* Tracking(s)
+  * Number
+  * URL
 * History
 * Order Date
 * Expected Date
 
+*State*
+
+* Created
+* Sent
+* Pickup
+* Delivered
+* Late
+* Lost
+* Refunded
+* Delivery Issue
+
+
+*Order State*
+
+* Open
+* Closed
