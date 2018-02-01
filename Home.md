@@ -10,11 +10,13 @@
 * Tracking(s)
   * Number
   * URL
+  * Tracking State
+  * Trackable
 * History
 * Order Date
 * Expected Date
 
-*State*
+*Tracking State*
 
 * Created
 * Sent
